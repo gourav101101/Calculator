@@ -7,6 +7,12 @@ import HexCalc from './components/HexCalc'
 import HexToDec from './components/HexToDec'
 import DecToHex from './components/DecToHex'
 import PercentageSection from './components/PercentageSection'
+import LogBase2Calculator from './components2/LogBase2Calculator'
+import LogBase2ArgumentCalculator from './components2/LogBase2ArgumentCalculator'
+import LogCalculator from './components2/LogCalculator'
+import LogArgumentCalculator from './components2/LogArgumentCalculator'
+import LogBaseCalculator from './components2/LogBaseCalculator'
+import PercentGivenValueCalculator from "./components2/PercentGivenValueCalculator";
 
 export default function App() {
   return (
@@ -35,6 +41,28 @@ export default function App() {
         </div>
 
         <PercentageSection />
+
+        <div className="mt-4 font-bold">Log Base 2 Calculator</div>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-2 mb-4">
+          <LogBase2Calculator />
+          <LogBase2ArgumentCalculator />
+        </div>
+
+        <div className="mt-4 font-bold">Log Calculator</div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-2 mb-4">
+          <LogCalculator />
+          <LogArgumentCalculator />
+          <LogBaseCalculator />
+        </div>
+
+
+        <div className="mt-4 font-bold">Percent Given Value Calculator</div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-2 mb-4">
+          <PercentGivenValueCalculator/>
+        </div>
+
+
+
 
       </div>
     </div>
